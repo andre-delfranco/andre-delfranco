@@ -10,13 +10,15 @@ My current focus is on building a robust foundation in machine learning and soft
 * 💼 Open to global remote opportunities where I can apply my analytical background and AI skills to build scalable solutions.
 
 📂 Featured Projects:
+* [MS Trainer](https://github.com/andre-delfranco/ms-trainer) — Mobile-first full-stack web app for logging strength-training workouts, with a rescheduling engine that shifts pending sessions in an atomic transaction. Built with AI coding tools. TypeScript, Next.js, Prisma, PostgreSQL. [Live app](https://ms-trainer.vercel.app)
 * [Access Log Anomaly Detector](https://github.com/andre-delfranco/detector-anomalias-acessos) — Machine Learning (Isolation Forest) model that automatically flags suspicious login patterns: unusual hours, locations, and devices.
 * [Spreadsheet Organizer](https://github.com/andre-delfranco/organizador-planilhas) — Python script that automatically cleans and organizes messy spreadsheets (duplicates, dates, formatting).
 * [Customer Service Message Automation](https://github.com/andre-delfranco/automacao-mensagens-atendimento) — Generates personalized support messages based on ticket status.
 * [Mini Data Analysis](https://github.com/andre-delfranco/mini-analise-dados-suporte) — Analyzes support ticket data and generates automatic summaries and charts.
 
 🛠️ Tech Stack:
-Python, Pandas, Matplotlib, Scikit-learn
+- Data & ML: Python, Pandas, Matplotlib, Scikit-learn
+- Web (AI-assisted development): TypeScript, Next.js, Prisma, PostgreSQL, TailwindCSS
 
 📚 Currently studying:
 * TensorFlow, Keras, Prompt Engineering, NLP, Docker, N8N, Portainer
@@ -38,13 +40,14 @@ Meu foco atual é construir uma base técnica robusta em aprendizado de máquina
 * 💼 Aberto a oportunidades remotas globais, onde eu possa aplicar minha bagagem analítica e novas habilidades em IA.
 
 📂 Projetos em Destaque:
+* [MS Trainer](https://github.com/andre-delfranco/ms-trainer) — Aplicação web full-stack mobile-first para registro de treinos de musculação, com motor de reagendamento que empurra os treinos pendentes em uma transação atômica. Desenvolvida com ferramentas de IA. TypeScript, Next.js, Prisma, PostgreSQL. [App no ar](https://ms-trainer.vercel.app)
 * [Detector de Anomalias em Logs de Acesso](https://github.com/andre-delfranco/detector-anomalias-acessos) — Modelo de Machine Learning (Isolation Forest) que identifica automaticamente padrões suspeitos de login: horários, localizações e dispositivos incomuns.
 * [Organizador de Planilhas](https://github.com/andre-delfranco/organizador-planilhas) — Script em Python que limpa e organiza planilhas bagunçadas automaticamente (duplicatas, datas, formatação).
 * [Automação de Mensagens de Atendimento](https://github.com/andre-delfranco/automacao-mensagens-atendimento) — Gera mensagens de atendimento personalizadas com base no status do chamado.
 * [Mini Análise de Dados](https://github.com/andre-delfranco/mini-analise-dados-suporte) — Analisa dados de chamados de suporte e gera resumos e gráficos automáticos.
 
-🛠️ Tecnologias (usadas nos projetos):
-* Python, Pandas, Matplotlib, Scikit-learn
+- Dados e ML: Python, Pandas, Matplotlib, Scikit-learn
+- Web (desenvolvimento assistido por IA): TypeScript, Next.js, Prisma, PostgreSQL, TailwindCSS
 
 📚 Atualmente estudando:
 * TensorFlow, Keras, Engenharia de Prompts, NLP, Docker, N8N, Portainer
